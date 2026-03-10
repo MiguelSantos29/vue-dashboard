@@ -1,0 +1,72 @@
+\documentclass[a4paper, 11pt]{report}
+% Corrigir problemas com recuo automático de parágrafos
+\setlength{\parindent}{15pt}     % Forçar recuo
+\setlength{\parskip}{0pt}        % Remover espaço vertical entre parágrafos
+\usepackage{etoolbox}
+\pretocmd{\chapter}{\setlength{\parindent}{15pt}}{}{}
+\setlength{\parindent}{15pt}     % Forçar recuo
+\setlength{\parskip}{0pt}
+\setcounter{tocdepth}{3}
+
+% Import the setup
+\input{setup}
+\backgroundsetup{
+    contents={}
+}
+
+\begin{document}
+
+% TITLE PAGE
+% Remove the page number from the first page
+\thispagestyle{empty}
+
+% UNIVERSITY LOGO
+\begin{figure}
+    \begin{flushleft}
+        \includegraphics[width=75mm]{imagens/logo_di.png}
+    \end{flushleft}
+\end{figure}
+\vspace*{8mm}
+
+% TITLE 
+\begin{center}
+    % Course
+    {\fontsize{20}{20}\textbf{Engenharia Informática  \\
+    Interface Pessoa e Máquina}} \\
+    \vspace{15mm}
+
+    % Title
+    {\fontsize{24}{\baselineskip}\textbf{InsideAirbnb}} \\
+    
+\end{center}
+\vspace{15mm}
+
+% Authors
+\begin{flushleft}
+
+    \vspace{70mm}
+    
+    \textbf{Nome/Número } \\
+    Miguel Santos a72443 \\
+
+    \vspace{5mm}
+    
+    Data \\
+    13 / 10 /2025 \\
+\end{flushleft}
+
+\vfill
+\newpage
+\renewcommand{\contentsname}{Índice}
+\tableofcontents
+
+% CHAPTERS/SECTIONS
+% Insert here your chapter and sections
+\input{sections/chapter1}
+\input{sections/cap2}
+\input{sections/cap3}
+\input{sections/cap4}
+
+\printindex
+\newpage
+\end{document}

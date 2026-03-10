@@ -1,0 +1,26 @@
+<svg
+  width="180"
+  height="40"
+  viewBox="0 0 180 40"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Icon -->
+  <rect x="0" y="6" width="28" height="28" rx="6" fill="#4c45d8"/>
+  <path
+    d="M14 11 L21 18 L14 25 L7 18 Z"
+    fill="#95f3b6"
+  />
+
+  <!-- Text -->
+  <text
+    x="40"
+    y="26"
+    font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="18"
+    font-weight="700"
+    fill="#4c45d8"
+  >
+    Inside
+    <tspan fill="#95f3b6">Airbnb</tspan>
+  </text>
+</svg>

@@ -1,0 +1,61 @@
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{geometry}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{textgreek}
+\usepackage{fancyhdr}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[absolute,overlay]{textpos}
+\usepackage{background}
+\usepackage{lipsum}
+\usepackage[portuguese]{babel}
+\usepackage{makeidx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{hyperref}
+
+% PAGE LAYOUT
+\geometry{a4paper, margin=1in}
+\usepackage{indentfirst}
+
+% FIGURE/TABLE
+\usepackage{caption}
+% Add this configuration to set the font size for captions
+\captionsetup[figure]{font=footnotesize}
+\captionsetup[table]{font=footnotesize}
+% Number figures and tables with section number
+\numberwithin{figure}{chapter}
+\numberwithin{table}{chapter}
+
+% BIBLIOGRAPHY
+% Use apalike style for alphabetical order and author-year citations
+\usepackage{natbib}
+%\bibliographystyle{apalike}  
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage[utf8]{inputenc}  % Garante a codificação UTF-8
+\usepackage{listings}
+\usepackage{xcolor}
+\lstset{
+    inputencoding=utf8,      % Suporte a caracteres especiais
+    extendedchars=true,      % Permite caracteres como ç, ã, õ
+    literate={ã}{{\~a}}1 {õ}{{\~o}}1 {ç}{{\c{c}}}1 {é}{{\'e}}1 {ê}{{\^e}}1 {ó}{{\'o}}1 {ô}{{\^o}}1 {í}{{\'i}}1 {ú}{{\'u}}1 {à}{{\`a}}1,
+}
+
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}
+  {\chaptername\ \thechapter}{10pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-40pt}{20pt}
+

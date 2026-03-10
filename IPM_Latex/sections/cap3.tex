@@ -1,0 +1,154 @@
+\chapter{Analise de resultados}
+
+Nesta análise iremos ver todos os usercases e com base nas dificuldades atuais e nas suas citações, ajustar o nosso modelo de maneira a que consiga satisfazer na totalidade todas as suas necessidades. 
+\section{User case - José Silva}
+
+O caso do José, sendo investigador e possuir técnicas básicas em programação e office 365, partiu se do pressuposto que o mesmo se consegue adotar a uma interface web simples então partiu se para analisar as suas necessidades. O trabalho do mesmo passa por fazer seleção de conjuntos de dados e analises temporais do mesmo. Segundo o mesmo, a pior parte e o tempo gasto em filtragem e seleção dos dados. 
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/jose1.png}    
+\caption{Imagem representativa da tab "Consulta de Dados"}
+\end{figure} 
+
+Como é possível observar pela imagem 3.1, mostramos um screenshoot da aplicação durante o processo de consulta de dados. Aqui é possível observar que o mesmo consegue aplicar diversos tipos de filtros na base de dados atual. Desde  filtros temporais (imagem 3.2), a filtros por localização, preço (imagem 3.3), pelo tipo de casa (T0/T1/..), pela qualidade (se AL ou privada) e até mesmo ordenar os resultados dos filtros. Desta forma a aplicação de filtros fica simples e intuitiva e segue o padrão já observado na indústria criando desde já a sensação de hábito ao utilizador. 
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.36\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/jose2.png}
+        \caption{Filtro de tempo}
+        \label{fig:figura1}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.36\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{imagens/jose3.png}
+        \caption{Filtro de preço}
+        \label{fig:figura2}
+    \end{minipage}
+    \caption{Duas figuras lado a lado}
+\end{figure}
+
+
+
+Já a nível de definir filtros em si, é possível observar pelas imagens acima que a utilização dos filtros intuitiva e familiar com o quotidiano facilita o uso dos mesmos e ajuda a evitar erros.
+
+Também é possível observar todos os filtros até agora aplicados assim como remover qualquer um deles utilizando a cruz dentro do filtro que pretende apagar. Também no final dessa bar e possível observar um botão com a opção de poder remover todos os filtros aplicados de uma vez. Foi optado colocar afastado dos filtros aplicados para "dificultar" a ida ao mesmo para prevenir o uso por engano do mesmo mas não longe o suficiente para não perceber o seu contexto.
+
+Já para satisfazer este utilizador é possível guardar os filtros na página de maneira a que se o mesmo quiser seja fácil voltar aos filtros anteriormente utilizados. Por fim o mesmo também pode exportar o resultado das suas pesquisas e filtros em dois tipos de dados  (JSON e CSV) como é possível observar na imagem 3.4. Quando esta ação é realizada abre uma pop-up informando o utilizador se foi guardado com sucesso ou ocorreu algum erro na exportação fazendo assim com que o utilizador esteja sempre informado do que se esta a passar no sistema e quais erros pode encontrar.  Assim apenas com esta tab da interface conseguimos responder as necessidades de todo o user case de maneira intuitiva para o utilizador. 
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/jose4.png}    
+\caption{Opção de exportar pesquisa}
+\end{figure} 
+
+
+\section{User case - Maria Santos}
+
+O caso da Maria, sendo vereadora e com competências técnicas em ferramentas como PowerPoint, sistemas de SIG e Power BI, partiu-se do pressuposto de que a utilizadora necessita de uma interface simples, mas visualmente apelativa e orientada para a tomada de decisão. Assim, analisaram-se as suas principais necessidades e o contexto em que a aplicação seria utilizada.
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.35]{imagens/maria1.png}    
+\caption{Dasboard na tab de Procura por anomalias}
+\end{figure} 
+
+Como é possível reparar pela imagem 3.6, esta tab tem logo um pequeno resumo de bastante informação que é importante a utilizadora. Assim a mesma, ao abrir a tab consegue ter uma pequena lista onde percebe as tendências atuais, como está o nivel de anomalias, assim como um total de anomalias resolvidas fortalecendo o uso da plataforma como tracking do seu trabalho. 
+
+Tem também um pequeno ranking de todas as cidades para rápida perceção de onde necessita maior atenção. 
+
+Entre estes dois quadros, é possível também observar mais detalhes quer seja em mapa ou em lista. Desta forma conseguimos ter um pequeno resumo do ponto de situação atual de maneira a utilizadora estar sempre localizada assim como acesso rápido e intuitivo de informações mais completas tendo a seu dispor uma pequena dashboard. Por fim e na lateral direita tem uma lista de notificações/alertas rápidos para anomalias para uma rápida observação permitindo assim uma tomada de decisão mais veloz. Os mesmos tem um overlay de cor indicando a importância de cada alerta tornando assim ainda mais intuitivo cada alerta em si. Estes também podem ser selecionados para obter uma informação mais detalhada.
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/maria2.png}    
+\caption{Opção de selecionar um alerta}
+\end{figure} 
+
+Ao selecionar o alerta e possível observar um pequeno mapa com pins sobre a localização dos mesmos assim como saber posteriormente detalhes do dono de casa  assim como obter direções até determinada localização. Desta forma podemos expandir a informação sempre que desejada mas mantendo um estilo simples e limpo na sua base. Também usamos mapas reais de maneira a criar maior familiaridade com os mapas reais para melhor interpretação. 
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/maria3.png}    
+\caption{Opção de exportar pesquisa}
+\end{figure} 
+
+No dashboard principal tem a opção de ver logo no mapa. Implementando uma bar de filtros fazendo assim o mapa ainda mais percetível. Com certos filtros aplicados podemos ver overlays de densidade utilizando cores para exprimir a quantidade de densidade no local. Utilizando o mesmo esquema de cores em que o utilizador esta habituado tanto na aplicação como na realidade melhora a experiência e curva de aprendizagem a utilizar a aplicação. 
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/maria4.png}    
+\caption{Opção de consultar mapa}
+\end{figure} 
+
+De modo a aumentar ainda mais a produtividade também foi implementado um sistema de cards do estilo já anteriormente referido com filtros ajustados as novas necessidades de forma a poder visualizar e filtrar um grande volume de dados e obter informações rapidamente à cerca de futuros problemas,problemas atuais numa dada cidade de um certo género de casas.
+
+
+Desta forma conseguimos satisfazer todas as necessidades da utilizadora e abrindo possibilidades para explorar novas maneiras de filtrar dados para justificar as suas políticas. 
+
+\section{User case - António Costa}
+
+O caso do António, sendo estudante de Mestrado, parte do pressuposto de que o utilizador procura uma interface simples, visualmente apelativa e com forte impacto gráfico. O trabalho do utilizador envolve a criação de conteúdos que comuniquem de forma clara e rápida os efeitos do alojamento local nas comunidades jovens e no mercado de habitação. Assim, a principal preocupação foi desenvolver uma interface que permita gerar gráficos e visualizações de dados simples, comparativas e facilmente partilháveis nas redes sociais ou apresentações.
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.5]{imagens/ant1.png}    
+\caption{Opção de consultar mapa}
+\end{figure} 
+
+Decidi então criar uma secção para gerir toda a estatística. Assim todos os possíveis utilizadores que queiram acessar as mesmas, seja intuitivo onde procurar. Neste pequeno dashboard dentro desta secção é possível ver uma search bar (que no próximo tópico irei abordar a sua utilização) em que é possível procurar e filtrar estatísticas por cidade. Depois o utilizador irá poder navegar por um conjunto de gráficos onde os mesmos podem ser editados de maneira a apenas aparecer a informação desejada. 
+
+Também esta implementada a opção de poder comparar duas cidades ou até mesmo comparar entre anos diferentes aumentando  assim a possibilidade de gerar gráficos diferentes e a medida de cada utilizador. 
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/ant2.png}    
+\caption{Opção de comparar cidades}
+\end{figure} 
+
+Selecionando a opção de comparar 2 cidades é possível ver na imagem o resultado obtido. É possível observar as opções selecionadas, sendo assim fácil de selecionar e retirar qualquer seleção seguindo assim os padrões da indústria. 
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/ant3.png}    
+\caption{aviso de utilização}
+\end{figure} 
+
+
+De maneira a ficar fácil e prático exportar qualquer gráfico decidi então que uma das maneiras mais praticas seria selecionando os mesmos. Mas como numa primeira vez esta opção pode não ser intuitiva, na primeira vez que o utilizador abre esta secção abre um overlay com a informação de como guardar um gráfico. Como esta opção podia se tornar aborrecida com uso desta secção com regularidade, foi então colocado uma checkbox para se lembrar da opção e nunca mais mostrar overlay. Desta forma garantimos que qualquer utilizador sabe utilizar todas as funcionalidades assim como nunca mais receber conhecimento sobre a aplicação já adquirido. 
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.4]{imagens/ant4.png}    
+\caption{Guardar gráfico}
+\end{figure} 
+
+
+Quando selecionado um gráfico com a intenção de o guardar, o utilizador recebe um overlay igual ao da imagem 3.13. Assim ele decide em que formato quer guardar deixando que o utilizador tenha total controlo. Seguindo padrões já acima mencionados, após selecionado a opção o utilizador irá ser informado do resultado da opção escolhida podendo também aparecer uma loading bar se o ficheiro for grande.
+
+Também e de modo a facilitar todo o trabalho do utilizador oferecemos também a possibilidade de partilhar diretamente em diversas redes sociais. Se escolhido algumas destas opções depois ira ser usado a API da rede social escolhida. 
+
+
+\section{Analise geral}
+Agora irei abordar outras técnicas utilizadas não mencionadas diretamente nas analises do user cases mas de certa forma incluídas em todos eles.
+
+Todas as barras de procura oferecem auto complete à medida que o utilizador vai digitando de forma a tornar toda a experiência facilitada ao utilizador. 
+
+Para garantir consistência foi feita uma divisão na dashboard de todas as secções que o utilizador pode navegar, de forma a que o utilizador saiba onde deve navegar mas garantimos consistência de uso entre as mesmas de modo a que o utilizador já esteja habituado a todo o processo e onde deve procurar e navegar para realizar todas as suas necessidades. 
+
+Criação de uma dashboad como homepage com diversos atalhos para várias áreas da aplicação de modo  a utilizar atalhos para rápida navegação entre paginas.
+
+Sempre que possível optamos por dar ao utilizador feedback informativo das suas ações. Isto inclui a utilização de diferentes pop-ups com adição de conteúdo ou mensagens de sucesso, ou erros explicando o erro sempre que possível. Assim garantimos uma melhor experiência do utilizador em vários pontos da aplicação. 
+
+Optei por utilizar botões com imagens bastantes ilustrativas ou até mesmo a utilização de botões já amplamente utilizados na indústria para os mesmos efeitos, de forma a garantir que o utilizador esteja sempre confortável no uso da aplicação e nunca tenha dúvidas do efeito que cada botão.
+
+Para garantir que utilizador está sempre sob controlo de todas as ações na nossa aplicação, garantimos que com acesso a botões simples e intuitivos(cruz) que este pode sempre anular e voltar atrás nas suas ações para garantir que o mesmo esteja sempre dentro do controlo. 
+
+
+Foi optado por um esquema de cores simples e sempre no mesmo padrão de iluminação de modo ao utilizador saber sempre em que tab está na dashboard assim como quais as seleções atuais ou até mesmo seguindo padrões de cor conhecidos do mundo real para um melhor uso e perceção do sistema. 
